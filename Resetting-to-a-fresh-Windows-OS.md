@@ -2,7 +2,7 @@
 # The two main methods directly through preinstalled OS.
 When you are resetting you can either go through the OS:
 
-**Settings > Update and Security > Recovery > Get started.**
+`**Settings > Update and Security > Recovery > Get started.**`
 
 Or you can do a complete fresh installation through a Windows ISO file.
 
