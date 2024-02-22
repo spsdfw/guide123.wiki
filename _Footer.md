@@ -1,1 +1,1 @@
-You have been warned.
+Any bugs or errors will not be responded too. YOU HAVE BEEN WARNED!
