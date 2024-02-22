@@ -1,3 +1,2 @@
 # Overview
-nav:
-   #Introduction
+[Introduction](https://github.com/spsdfw/guide123/wiki/Introduction)
