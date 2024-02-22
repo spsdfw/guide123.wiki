@@ -6,4 +6,4 @@ When you are resetting you can either go through the OS:
 
 Or you can do a complete fresh installation through a Windows ISO file.
 
-> First download the media creation file. [Win10](https://www.microsoft.com/en-us/software-download/windows10) [Win11](https://www.microsoft.com/en-us/software-download/windows11)
+   * First download the media creation file. [Win10](https://www.microsoft.com/en-us/software-download/windows10) [Win11](https://www.microsoft.com/en-us/software-download/windows11)
